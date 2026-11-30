@@ -25,8 +25,10 @@
             <p class="scSet-price">
               <del class="scDel">{{ num(setRow.normal) }}<span class="scYen">円</span></del>
               <span class="scArrow" aria-hidden="true">▶</span>
-              <strong class="scNew -large">{{ num(setRow.price) }}<span class="scYen">円</span></strong>
-              <span class="scBadge">追加割</span>
+              <span class="scSet-after">
+                <strong class="scNew -large">{{ num(setRow.price) }}<span class="scYen">円</span></strong>
+                <span class="scBadge">追加割</span>
+              </span>
             </p>
           </div>
         </div>
@@ -350,6 +352,12 @@
     margin: 0;
     font-size: 24px;
   }
+  // 割引後料金と「追加割」はセットで改行させる
+  .scSet-after {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+  }
   .scBadge {
     margin-left: 12px;
     padding: 4px 10px;
@@ -587,6 +595,11 @@
         border-bottom-width: 18px;
         border-left-width: 12px;
       }
+    }
+    .scSet-after {
+      display: flex;
+      justify-content: center;
+      width: 100%;
     }
     .scSet-price {
       justify-content: center;
