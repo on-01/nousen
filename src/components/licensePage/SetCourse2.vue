@@ -88,32 +88,34 @@
         </div>
       </div>
 
-      <table class="scTable">
-        <thead>
-          <tr>
-            <th scope="col">コース</th>
-            <th scope="col">通学追加</th>
-            <th scope="col">オンライン追加</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr v-for="row in addRows" :key="row.key">
-            <th scope="row">{{ row.label }}</th>
-            <td>
-              <strong class="scTable-price">{{ yen(row.school.price) }}</strong>
-              <span class="scTable-normal">
-                (通常 {{ yen(row.school.normal) }})
-              </span>
-            </td>
-            <td>
-              <strong class="scTable-price">{{ yen(row.online.price) }}</strong>
-              <span class="scTable-normal">
-                (通常 {{ yen(row.online.normal) }})
-              </span>
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="scTableWrap">
+        <table class="scTable">
+          <thead>
+            <tr>
+              <th scope="col">コース</th>
+              <th scope="col">通学追加</th>
+              <th scope="col">オンライン追加</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="row in addRows" :key="row.key">
+              <th scope="row">{{ row.label }}</th>
+              <td>
+                <strong class="scTable-price">{{ yen(row.school.price) }}</strong>
+                <span class="scTable-normal">
+                  (通常 {{ yen(row.school.normal) }})
+                </span>
+              </td>
+              <td>
+                <strong class="scTable-price">{{ yen(row.online.price) }}</strong>
+                <span class="scTable-normal">
+                  (通常 {{ yen(row.online.normal) }})
+                </span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <ul class="scNotes">
         <li>※表示価格はすべて税込です。</li>
@@ -195,6 +197,18 @@
   $orange: #ef6c00;
   $cream: #fff8cc;
   $gray: #555;
+  $tableBorder: #e3c08f;
+  $tableHead: #fde3bf;
+  $tableRowHead: #fff5dc;
+
+  .scPrice,
+  .scPrice *,
+  .scAdd,
+  .scAdd *,
+  .scTableWrap,
+  .scNotes {
+    box-sizing: border-box;
+  }
 
   .setCourse {
     width: 100%;
@@ -442,26 +456,43 @@
   }
 
   /* 追加料金表 */
-  .scTable {
-    width: 100%;
+  .scTableWrap {
     max-width: 700px;
     margin: 16px auto 0;
+    border: 1px solid $tableBorder;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .scTable {
+    width: 100%;
     border-collapse: collapse;
     th,
     td {
       padding: 8px 6px;
-      border: 1px solid #bbb;
+      border-right: 1px solid $tableBorder;
+      border-bottom: 1px solid $tableBorder;
       text-align: center;
       vertical-align: middle;
       line-height: 1.4;
+      background-color: #fff;
+    }
+    th:last-child,
+    td:last-child {
+      border-right: none;
+    }
+    tbody tr:last-child th,
+    tbody tr:last-child td {
+      border-bottom: none;
     }
     thead th {
       font-size: 17px;
-      background-color: $cream;
+      color: #333;
+      background-color: $tableHead;
     }
     tbody th {
       font-size: 17px;
-      background-color: #fffdf0;
+      color: #333;
+      background-color: $tableRowHead;
     }
   }
   .scTable-price {
