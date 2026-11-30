@@ -12,27 +12,27 @@ export default {
   discountRate: 70,
 
   courses: {
-    // 2級土木施工管理技士（通学）
+    // 2級土木施工管理技士（dobokuS.vue）
     dobokuS: {
       school: { set: 46200, first: 36300, second: 19800 },
       online: { set: 44000, first: 33000, second: 19800 },
     },
-    // 2級土木施工管理技士（通信）
+    // 1級土木施工管理技士（dobokuF.vue）
     dobokuF: {
       school: { set: 46200, first: 36300, second: 19800 },
       online: { set: 44000, first: 33000, second: 19800 },
     },
-    // 2級建築施工管理技士（通学）
+    // 2級建築施工管理技士（KenchikuS.vue）
     kenchikuS: {
       school: { set: 46200, first: 36300, second: 18700 },
       online: { set: 44000, first: 33000, second: 19800 },
     },
-    // 2級建築施工管理技士（通信）
+    // 1級建築施工管理技士（KenchikuF.vue）
     kenchikuF: {
       school: { set: 46200, first: 36300, second: 19800 },
       online: { set: 44000, first: 33000, second: 19800 },
     },
-    // 2級電気工事施工管理技士（通学）
+    // 2級電気工事施工管理技士（DenkikoujiS.vue）
     denkikoujiS: {
       school: { set: 46200, first: 37400, second: 18150 },
       online: { set: 44000, first: 34100, second: 19800 },
