@@ -431,7 +431,6 @@
             <br />
             <b class="hayaben_red">無料の先行学習特典</b>です。
           </p>
-          <p class="hayaben-condition">対象者・視聴開始条件：要確認</p>
         </div>
       </div>
       <table class="hayaben-table">
@@ -460,7 +459,6 @@
         最新年度＋前年度の講義動画
         <br />
         <b>合計 約35時間</b>
-        <span class="hayaben-total-note">※対象コースは要確認</span>
       </p>
       <div class="hayaben-body">
         <p class="hayaben-note">視聴期間中は何度でも繰り返し視聴できます。</p>
@@ -1890,7 +1888,7 @@
   .hayaben-body {
     text-align: center;
   }
-  // 説明文と条件の枠を左端で揃える
+  // 説明文を左揃えのまま中央に配置
   .hayaben-inner {
     display: inline-block;
     text-align: left;
@@ -1906,15 +1904,6 @@
     text-align: left;
     font-size: 17px;
     font-weight: 700;
-  }
-  .hayaben-condition {
-    display: inline-block;
-    margin: 12px 0 0;
-    padding: 4px 10px;
-    border: 1px dashed #000;
-    color: #000;
-    font-size: 14px;
-    font-weight: 600;
   }
   .hayaben-sp {
     display: none;
@@ -1953,13 +1942,6 @@
       line-height: 1.3;
     }
   }
-  .hayaben-total-note {
-    display: block;
-    margin-top: 2px;
-    color: #000;
-    font-size: 14px;
-    font-weight: 600;
-  }
   @media print, screen and (max-width: 560px) {
     .hayaben-box {
       padding: 0 16px;
@@ -1970,9 +1952,6 @@
     .hayaben-lead,
     .hayaben-note {
       font-size: 15px;
-    }
-    .hayaben-condition {
-      font-size: 12px;
     }
     .hayaben-sp {
       display: inline;
@@ -1989,9 +1968,6 @@
       b {
         font-size: 24px;
       }
-    }
-    .hayaben-total-note {
-      font-size: 12px;
     }
   }
   .workshop-advisor-img {
