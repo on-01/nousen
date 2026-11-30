@@ -197,8 +197,8 @@
   $orange: #ef6c00;
   $cream: #fff8cc;
   $gray: #555;
-  $tableBorder: #e3c08f;
-  $tableHead: #fde3bf;
+  $tableBorder: $blue;
+  $tableHead: #dbeafb;
   $tableRowHead: #fff5dc;
 
   .scPrice,
