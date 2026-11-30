@@ -254,10 +254,22 @@
   }
 
   /* 共通パーツ */
+  // 取り消し線は数字と「円」で高さがずれないよう、要素全体に1本で引く
   .scDel {
+    position: relative;
+    display: inline-block;
     color: $gray;
-    text-decoration: line-through;
-    text-decoration-color: red;
+    text-decoration: none;
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 2px;
+      margin-top: -1px;
+      background-color: red;
+    }
   }
   .scArrow {
     color: $blue;
@@ -336,12 +348,12 @@
     flex-wrap: wrap;
     align-items: center;
     margin: 0;
-    font-size: 20px;
+    font-size: 24px;
   }
   .scBadge {
     margin-left: 12px;
     padding: 4px 10px;
-    font-size: 18px;
+    font-size: 28px;
     font-weight: 700;
     color: #fff;
     background-color: $orange;
@@ -400,7 +412,7 @@
     font-size: 18px;
   }
   .scCourse-normal {
-    font-size: 16px;
+    font-size: 20px;
   }
 
   .scInfo {
