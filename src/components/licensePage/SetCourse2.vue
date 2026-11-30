@@ -23,9 +23,9 @@
           <div class="scSet-body">
             <p class="scSet-note">通学・オンラインの通常料金合計</p>
             <p class="scSet-price">
-              <del class="scDel">{{ yen(setRow.normal) }}</del>
+              <del class="scDel">{{ num(setRow.normal) }}<span class="scYen">円</span></del>
               <span class="scArrow" aria-hidden="true">▶</span>
-              <strong class="scNew -large">{{ yen(setRow.price) }}</strong>
+              <strong class="scNew -large">{{ num(setRow.price) }}<span class="scYen">円</span></strong>
               <span class="scBadge">追加割</span>
             </p>
           </div>
@@ -38,10 +38,10 @@
           <p class="scCourse-price">
             <span class="scCourse-normal">
               通常
-              <del class="scDel">{{ yen(row.normal) }}</del>
+              <del class="scDel">{{ num(row.normal) }}<span class="scYen">円</span></del>
             </span>
             <span class="scArrow" aria-hidden="true">▶</span>
-            <strong class="scNew">{{ yen(row.price) }}</strong>
+            <strong class="scNew">{{ num(row.price) }}<span class="scYen">円</span></strong>
           </p>
         </div>
 
@@ -101,15 +101,15 @@
             <tr v-for="row in addRows" :key="row.key">
               <th scope="row">{{ row.label }}</th>
               <td>
-                <strong class="scTable-price">{{ yen(row.school.price) }}</strong>
+                <strong class="scTable-price">{{ num(row.school.price) }}<span class="scYen">円</span></strong>
                 <span class="scTable-normal">
-                  (通常 {{ yen(row.school.normal) }})
+                  (通常 {{ num(row.school.normal) }}<span class="scYen">円</span>)
                 </span>
               </td>
               <td>
-                <strong class="scTable-price">{{ yen(row.online.price) }}</strong>
+                <strong class="scTable-price">{{ num(row.online.price) }}<span class="scYen">円</span></strong>
                 <span class="scTable-normal">
-                  (通常 {{ yen(row.online.normal) }})
+                  (通常 {{ num(row.online.normal) }}<span class="scYen">円</span>)
                 </span>
               </td>
             </tr>
@@ -183,8 +183,9 @@
       discount(price) {
         return Math.round((price * (100 - this.rate)) / 100);
       },
-      yen(num) {
-        return String(num).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "円";
+      // 3桁区切り（「円」はテンプレート側で小さく表示）
+      num(value) {
+        return String(value).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
       },
     },
   };
@@ -262,6 +263,10 @@
     color: $blue;
     margin: 0 12px;
   }
+  .scYen {
+    font-size: 0.65em;
+    margin-left: 1px;
+  }
   .scNew {
     color: $orange;
     font-size: 32px;
@@ -296,14 +301,28 @@
     border-radius: 0 0 8px 8px;
   }
   .scSet-label {
+    position: relative;
     flex-shrink: 0;
-    margin: 0 16px 0 0;
-    padding: 10px 16px;
+    height: 48px;
+    margin: 0 28px 0 0;
+    padding: 0 8px 0 16px;
     font-size: 20px;
     font-weight: 700;
+    line-height: 48px;
     color: #fff;
     background-color: $navy;
-    border-radius: 6px;
+    border-radius: 6px 0 0 6px;
+    white-space: nowrap;
+    // 右側の矢印（＞）部分
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: -14px;
+      border-top: 24px solid transparent;
+      border-bottom: 24px solid transparent;
+      border-left: 14px solid $navy;
+    }
   }
   .scSet-body {
     flex: 1;
@@ -348,10 +367,12 @@
     }
   }
 
+  .scCourse + .scCourse {
+    margin-top: 8px;
+  }
   .scCourse {
     display: flex;
     align-items: stretch;
-    margin-bottom: 8px;
     border: 1px solid #c9dcf2;
     border-radius: 6px;
     overflow: hidden;
@@ -383,7 +404,7 @@
   }
 
   .scInfo {
-    margin: 16px 0 0;
+    margin: 24px 0 0;
     padding: 10px 16px;
     font-size: 15px;
     line-height: 1.6;
@@ -401,7 +422,7 @@
     display: flex;
     align-items: center;
     max-width: 700px;
-    margin: 40px auto 0;
+    margin: 24px auto 0;
     padding: 16px 20px;
     background-color: $lightBlue;
     border-radius: 8px;
@@ -542,9 +563,18 @@
       text-align: center;
     }
     .scSet-label {
-      margin: 0 0 8px;
+      align-self: center;
+      height: 36px;
+      margin: 0 12px 8px 0;
+      padding: 0 6px 0 12px;
       font-size: 17px;
-      padding: 6px 12px;
+      line-height: 36px;
+      &::after {
+        right: -12px;
+        border-top-width: 18px;
+        border-bottom-width: 18px;
+        border-left-width: 12px;
+      }
     }
     .scSet-price {
       justify-content: center;
