@@ -199,7 +199,7 @@
 
             <div class="bg-white">
               <FollowUpDenkikouji />
-              <SetCourse2 title="通学＋オンラインセット" />
+              <SetCourse2 title="通学＋オンラインセット" course="denkikoujiS" />
             </div>
 
             <section class="voice">

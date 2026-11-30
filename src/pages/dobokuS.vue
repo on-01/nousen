@@ -133,7 +133,7 @@
             />
 
             <div class="bg-white">
-              <SetCourse2 title="通学＋オンラインセット" />
+              <SetCourse2 title="通学＋オンラインセット" course="dobokuS" />
             </div>
 
             <section class="voice">
@@ -340,7 +340,7 @@
             </div>
 
             <div class="bg-white">
-              <SetCourse2 title="通学＋オンラインセット" />
+              <SetCourse2 title="通学＋オンラインセット" course="dobokuS" />
             </div>
 
             <section class="voice">

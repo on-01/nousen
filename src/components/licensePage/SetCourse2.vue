@@ -13,98 +13,189 @@
           alt="通学＋オンラインセット 共通のテキスト・同じ講義内容で追加する講座が70%割引"
         />
       </figure>
-      <p class="setCourse-price">料金</p>
-      <div class="setCourse-menu">
-        <p><span>セット</span></p>
-        <p>
-          一次・二次セット
-          <del>106,700円</del>
-          ▶️57,860円（セット割＋追加割）
-        </p>
-        <p><span>コース別</span></p>
-        <p>
-          一次コース
-          <del>69,300円</del>
-          ▶️43,890円（追加割）
-        </p>
-        <p>
-          二次コース
-          <del>37,400円</del>
-          ▶️24,310円（追加割）
+
+      <!-- ===== セット料金 ===== -->
+      <div class="scPrice">
+        <p class="scPrice-head">通学＋オンライン セット料金</p>
+
+        <div class="scSet">
+          <p class="scSet-label">{{ setRow.label }}</p>
+          <div class="scSet-body">
+            <p class="scSet-note">通学・オンラインの通常料金合計</p>
+            <p class="scSet-price">
+              <del class="scDel">{{ yen(setRow.normal) }}</del>
+              <span class="scArrow" aria-hidden="true">▶</span>
+              <strong class="scNew -large">{{ yen(setRow.price) }}</strong>
+              <span class="scBadge">追加割</span>
+            </p>
+          </div>
+        </div>
+
+        <p class="scSubHead"><span>コース別の料金</span></p>
+
+        <div v-for="row in courseRows" :key="row.key" class="scCourse">
+          <p class="scCourse-label">{{ row.label }}</p>
+          <p class="scCourse-price">
+            <span class="scCourse-normal">
+              通常
+              <del class="scDel">{{ yen(row.normal) }}</del>
+            </span>
+            <span class="scArrow" aria-hidden="true">▶</span>
+            <strong class="scNew">{{ yen(row.price) }}</strong>
+          </p>
+        </div>
+
+        <p class="scInfo">
+          ※ セット料金は、<span class="-blue">オンライン講座に通学講座を追加した場合</span>の料金です。
         </p>
       </div>
-    </div>
-    <div class="setCourse-inner">
-      <p class="setCourse-text -table">後から追加することも可能です！</p>
-      <p class="table-text">
-        同じ科目を（通常料金70%引きの価格で）追加できます。
-      </p>
-      <div class="setCourse-tableWrap">
-        <div class="setCourse-table">
-          <ul class="setCourse-tableFlex">
-            <li class="setCourse-tableItem -yellow">コース</li>
-            <li class="setCourse-tableItem -yellow">通学追加</li>
-            <li class="setCourse-tableItem -yellow">オンライン追加</li>
-          </ul>
-          <ul class="setCourse-tableFlex">
-            <li class="setCourse-tableItem">一次・二次セット</li>
-            <li class="setCourse-tableItem">
-              13,860円
-              <br />
-              (46,200円の70%割引)
-            </li>
-            <li class="setCourse-tableItem">
-              13,200円
-              <br />
-              (44,000円の70%割引)
-            </li>
-          </ul>
-          <ul class="setCourse-tableFlex">
-            <li class="setCourse-tableItem">一次コース</li>
-            <li class="setCourse-tableItem">
-              10,890円
-              <br />
-              (36,300円の70%割引)
-            </li>
-            <li class="setCourse-tableItem">
-              9,900円
-              <br />
-              (33,000円の70%割引)
-            </li>
-          </ul>
-          <ul class="setCourse-tableFlex">
-            <li class="setCourse-tableItem">二次コース</li>
-            <li class="setCourse-tableItem">
-              5,610円
-              <br />
-              (18,700円の70%割引)
-            </li>
-            <li class="setCourse-tableItem">
-              5,610円
-              <br />
-              (18,700円の70%割引)
-            </li>
-          </ul>
+
+      <!-- ===== 後から追加 ===== -->
+      <div class="scAdd">
+        <div class="scAdd-icons" aria-hidden="true">
+          <div class="scAdd-icon">
+            <svg viewBox="0 0 64 48" class="scAdd-svg">
+              <rect x="10" y="4" width="44" height="30" rx="3" fill="#1262b2" />
+              <rect x="14" y="8" width="36" height="22" fill="#fff" />
+              <path d="M4 38h56l-4 6H8z" fill="#1262b2" />
+            </svg>
+            <span class="scAdd-chip">オンライン</span>
+          </div>
+          <span class="scAdd-plus">＋</span>
+          <div class="scAdd-icon">
+            <svg viewBox="0 0 64 48" class="scAdd-svg">
+              <rect x="22" y="2" width="40" height="24" rx="2" fill="#1262b2" />
+              <rect x="25" y="5" width="34" height="18" fill="#fff" />
+              <circle cx="12" cy="9" r="5" fill="#1262b2" />
+              <path d="M4 30c0-7 4-12 8-12s8 5 8 12z" fill="#1262b2" />
+              <path d="M17 20l10-6" stroke="#1262b2" stroke-width="2.5" />
+              <circle cx="30" cy="35" r="4" fill="#1262b2" />
+              <circle cx="42" cy="35" r="4" fill="#1262b2" />
+              <circle cx="54" cy="35" r="4" fill="#1262b2" />
+              <path
+                d="M24 47c0-5 3-7 6-7s6 2 6 7zM36 47c0-5 3-7 6-7s6 2 6 7zM48 47c0-5 3-7 6-7s6 2 6 7z"
+                fill="#1262b2"
+              />
+            </svg>
+            <span class="scAdd-chip">通 学</span>
+          </div>
+        </div>
+        <div class="scAdd-text">
+          <p class="scAdd-title">後からの追加も可能です！</p>
+          <p class="scAdd-desc">
+            同じコースを通常料金の<strong class="scAdd-rate">{{ rate }}%割引</strong>で追加できます。
+          </p>
         </div>
       </div>
-      <p class="table-text -bottom">
-        ※教材および添削は共通のため、追加されません
-        <br />
-        ※通学とオンライン講座の内容は原則同じですが、会場によって講師や一部内容が異なる場合があります
-      </p>
+
+      <table class="scTable">
+        <thead>
+          <tr>
+            <th scope="col">コース</th>
+            <th scope="col">通学追加</th>
+            <th scope="col">オンライン追加</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr v-for="row in addRows" :key="row.key">
+            <th scope="row">{{ row.label }}</th>
+            <td>
+              <strong class="scTable-price">{{ yen(row.school.price) }}</strong>
+              <span class="scTable-normal">
+                (通常 {{ yen(row.school.normal) }})
+              </span>
+            </td>
+            <td>
+              <strong class="scTable-price">{{ yen(row.online.price) }}</strong>
+              <span class="scTable-normal">
+                (通常 {{ yen(row.online.normal) }})
+              </span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <ul class="scNotes">
+        <li>※表示価格はすべて税込です。</li>
+        <li>※教材・添削は共通のため、追加提供はありません。</li>
+        <li>
+          ※通学講座とオンライン講座の内容は原則同じですが、会場によって講師や一部の講習内容が異なる場合があります。
+        </li>
+      </ul>
     </div>
   </div>
 </template>
 
 <script>
+  import PRICES from "../../data/setCoursePrices.js";
+
+  const COURSE_KEYS = [
+    { key: "set", label: "一次・二次セット" },
+    { key: "first", label: "一次コース" },
+    { key: "second", label: "二次コース" },
+  ];
+
   export default {
     props: {
       title: String,
+      // src/data/setCoursePrices.js の courses のキー（dobokuS など）
+      course: {
+        type: String,
+        default: "dobokuS",
+      },
+    },
+    computed: {
+      rate() {
+        return PRICES.discountRate;
+      },
+      prices() {
+        return PRICES.courses[this.course] || PRICES.courses.dobokuS;
+      },
+      // 通学・オンラインそれぞれの追加料金
+      addRows() {
+        const p = this.prices;
+        return COURSE_KEYS.map((c) => ({
+          key: c.key,
+          label: c.label,
+          school: { normal: p.school[c.key], price: this.discount(p.school[c.key]) },
+          online: { normal: p.online[c.key], price: this.discount(p.online[c.key]) },
+        }));
+      },
+      // セット料金 = オンライン通常料金 + 通学追加料金
+      rows() {
+        return this.addRows.map((r) => ({
+          key: r.key,
+          label: r.label,
+          normal: r.school.normal + r.online.normal,
+          price: r.online.normal + r.school.price,
+        }));
+      },
+      setRow() {
+        return this.rows[0];
+      },
+      courseRows() {
+        return this.rows.slice(1);
+      },
+    },
+    methods: {
+      discount(price) {
+        return Math.round((price * (100 - this.rate)) / 100);
+      },
+      yen(num) {
+        return String(num).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "円";
+      },
     },
   };
 </script>
 
 <style lang="scss" scoped>
+  $blue: #1262b2;
+  $navy: #0b3f80;
+  $lightBlue: #e9f3fd;
+  $orange: #ef6c00;
+  $cream: #fff8cc;
+  $gray: #555;
+
   .setCourse {
     width: 100%;
     background-color: #fff;
@@ -115,7 +206,6 @@
   .setCourse-inner {
     max-width: 1170px;
     margin: 0 auto;
-    // width: 100%;
     padding: 20px 40px;
   }
   .setCourse-title {
@@ -123,13 +213,11 @@
     font-size: 28px;
     font-weight: 700;
     color: #fff;
-    background-color: #1262b2;
+    background-color: $blue;
     padding: 1rem;
     text-align: center;
     margin: 0;
-    // box-shadow: 0px 5px 1px #006bad;
   }
-
   .setCourse-text {
     font-size: 18px;
     font-weight: 700;
@@ -137,10 +225,6 @@
     text-align: center;
     padding-top: 10px;
     margin: 0;
-  }
-
-  .setCourse-text.-table {
-    font-size: 24px;
   }
   .setCourse-image {
     max-width: 700px;
@@ -153,67 +237,255 @@
       height: auto;
     }
   }
-  .setCourse-price {
-    font-size: 18px;
-    font-weight: 700;
-    line-height: 1;
-    text-align: center;
-    color: #1da1f2;
-    border: 2px solid #1da1f2;
-    padding: 8px 0;
-    margin: 48px 0 12px;
+
+  /* 共通パーツ */
+  .scDel {
+    color: $gray;
+    text-decoration: line-through;
+    text-decoration-color: red;
   }
-  .setCourse-menu {
-    font-size: 18px;
-    padding: 4px;
-    text-align: center;
+  .scArrow {
+    color: $blue;
+    margin: 0 12px;
+  }
+  .scNew {
+    color: $orange;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .scNew.-large {
+    font-size: 40px;
   }
 
-  .setCourse-menu p {
-    margin: 0;
+  /* セット料金 */
+  .scPrice {
+    max-width: 700px;
+    margin: 48px auto 0;
   }
-  .setCourse-menu span {
+  .scPrice-head {
+    margin: 0;
+    padding: 10px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #fff;
+    text-align: center;
+    background-color: $blue;
+    border-radius: 8px 8px 0 0;
+  }
+  .scSet {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    background-color: $lightBlue;
+    border-radius: 0 0 8px 8px;
+  }
+  .scSet-label {
+    flex-shrink: 0;
+    margin: 0 16px 0 0;
+    padding: 10px 16px;
     font-size: 20px;
     font-weight: 700;
+    color: #fff;
+    background-color: $navy;
+    border-radius: 6px;
   }
-  .setCourse-tableWrap {
-    overflow: scroll;
-    margin: 10px 0 20px;
-    -ms-overflow-style: none;
-    scrollbar-width: none;
+  .scSet-body {
+    flex: 1;
   }
-  .setCourse-table {
-    max-width: 610px;
-    min-width: 610px;
-    margin: 0 auto;
-    border-bottom: solid 1px black;
-  }
-  .setCourse-tableFlex {
-    border-top: solid 1px black;
-    border-left: solid 1px black;
-    display: flex;
-  }
-
-  .setCourse-tableItem {
-    width: calc(100% / 3);
-    border-right: solid 1px black;
-    padding: 10px 0;
-    text-align: center;
-    line-height: 1.5;
-  }
-
-  .setCourse-tableItem.-yellow {
-    background-color: #fff8cc;
-    font-weight: 700;
-  }
-
-  .table-text {
+  .scSet-note {
     margin: 0;
-    text-align: center;
+    font-size: 14px;
+  }
+  .scSet-price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0;
+    font-size: 20px;
+  }
+  .scBadge {
+    margin-left: 12px;
+    padding: 4px 10px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    background-color: $orange;
+    border-radius: 6px;
   }
 
-  .table-text.-bottom {
-    margin-bottom: 20px;
+  .scSubHead {
+    display: flex;
+    align-items: center;
+    margin: 28px 0 12px;
+    font-size: 22px;
+    font-weight: 700;
+    color: $blue;
+    &::before,
+    &::after {
+      content: "";
+      flex: 1;
+      height: 2px;
+      background-color: $blue;
+    }
+    span {
+      padding: 0 16px;
+    }
+  }
+
+  .scCourse {
+    display: flex;
+    align-items: stretch;
+    margin-bottom: 8px;
+    border: 1px solid #c9dcf2;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .scCourse-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 32%;
+    margin: 0;
+    padding: 8px;
+    font-size: 20px;
+    font-weight: 700;
+    color: $navy;
+    background-color: $lightBlue;
+  }
+  .scCourse-price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    flex: 1;
+    margin: 0;
+    padding: 8px 16px;
+    font-size: 18px;
+  }
+  .scCourse-normal {
+    font-size: 16px;
+  }
+
+  .scInfo {
+    margin: 16px 0 0;
+    padding: 10px 16px;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: center;
+    background-color: $cream;
+    border-radius: 8px;
+    .-blue {
+      color: $blue;
+      font-weight: 700;
+    }
+  }
+
+  /* 後から追加 */
+  .scAdd {
+    display: flex;
+    align-items: center;
+    max-width: 700px;
+    margin: 40px auto 0;
+    padding: 16px 20px;
+    background-color: $lightBlue;
+    border-radius: 8px;
+  }
+  .scAdd-icons {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding-right: 20px;
+    margin-right: 20px;
+    border-right: 2px solid #c9dcf2;
+  }
+  .scAdd-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .scAdd-svg {
+    width: 64px;
+    height: 48px;
+  }
+  .scAdd-chip {
+    margin-top: 4px;
+    padding: 2px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    background-color: $blue;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+  .scAdd-plus {
+    margin: 0 8px 20px;
+    font-size: 28px;
+    font-weight: 700;
+    color: $blue;
+  }
+  .scAdd-title {
+    margin: 0 0 4px;
+    font-size: 24px;
+    font-weight: 700;
+    color: $blue;
+  }
+  .scAdd-desc {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  .scAdd-rate {
+    font-size: 26px;
+    color: $orange;
+  }
+
+  /* 追加料金表 */
+  .scTable {
+    width: 100%;
+    max-width: 700px;
+    margin: 16px auto 0;
+    border-collapse: collapse;
+    th,
+    td {
+      padding: 8px 6px;
+      border: 1px solid #bbb;
+      text-align: center;
+      vertical-align: middle;
+      line-height: 1.4;
+    }
+    thead th {
+      font-size: 17px;
+      background-color: $cream;
+    }
+    tbody th {
+      font-size: 17px;
+      background-color: #fffdf0;
+    }
+  }
+  .scTable-price {
+    display: block;
+    font-size: 22px;
+    color: $orange;
+  }
+  .scTable-normal {
+    display: block;
+    font-size: 14px;
+    color: $gray;
+  }
+
+  .scNotes {
+    max-width: 700px;
+    margin: 12px auto 20px;
+    padding: 0;
+    list-style: none;
+    font-size: 13px;
+    line-height: 1.7;
+    li {
+      padding-left: 1em;
+      text-indent: -1em;
+    }
   }
 
   @media print, screen and (max-width: 768px) {
@@ -226,11 +498,94 @@
     .setCourse-text {
       font-size: 16px;
     }
-    .setCourse-menu {
-      font-size: 16px;
+    .scPrice {
+      margin-top: 32px;
     }
-    .setCourse-menu span {
+    .scPrice-head {
       font-size: 18px;
+    }
+    .scSet {
+      flex-direction: column;
+      align-items: stretch;
+      padding: 12px;
+      text-align: center;
+    }
+    .scSet-label {
+      margin: 0 0 8px;
+      font-size: 17px;
+      padding: 6px 12px;
+    }
+    .scSet-price {
+      justify-content: center;
+      font-size: 17px;
+    }
+    .scNew {
+      font-size: 24px;
+    }
+    .scNew.-large {
+      font-size: 30px;
+    }
+    .scArrow {
+      margin: 0 6px;
+    }
+    .scBadge {
+      margin-left: 8px;
+      font-size: 14px;
+    }
+    .scSubHead {
+      font-size: 18px;
+    }
+    .scCourse-label {
+      width: 34%;
+      font-size: 15px;
+      padding: 6px 4px;
+    }
+    .scCourse-price {
+      padding: 6px 10px;
+      font-size: 15px;
+    }
+    .scCourse-normal {
+      font-size: 13px;
+    }
+    .scInfo {
+      font-size: 13px;
+      text-align: left;
+    }
+    .scAdd {
+      flex-direction: column;
+      padding: 16px;
+      text-align: center;
+    }
+    .scAdd-icons {
+      padding: 0 0 12px;
+      margin: 0 0 12px;
+      border-right: none;
+      border-bottom: 2px solid #c9dcf2;
+    }
+    .scAdd-title {
+      font-size: 19px;
+    }
+    .scAdd-desc {
+      font-size: 15px;
+    }
+    .scAdd-rate {
+      font-size: 21px;
+    }
+    .scTable {
+      th,
+      td {
+        padding: 6px 3px;
+      }
+      thead th,
+      tbody th {
+        font-size: 13px;
+      }
+    }
+    .scTable-price {
+      font-size: 17px;
+    }
+    .scTable-normal {
+      font-size: 11px;
     }
   }
 </style>

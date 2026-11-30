@@ -134,7 +134,7 @@
             />
 
             <div class="bg-white">
-              <SetCourse2 title="通学＋オンラインセット" />
+              <SetCourse2 title="通学＋オンラインセット" course="kenchikuS" />
             </div>
 
             <section class="voice">
@@ -404,7 +404,7 @@
             <div class="bg-white">
               <!-- <ExamKenchiku /> -->
               <FollowUpKenchoku />
-              <SetCourse2 title="通学＋オンラインセット" />
+              <SetCourse2 title="通学＋オンラインセット" course="kenchikuS" />
             </div>
 
             <section class="voice">
