@@ -81,7 +81,7 @@
                   />
                 </svg>
               </span>
-              <span class="scAdd-titleText">後からの追加も可能です！</span>
+              <span class="scAdd-titleText"><span class="scAdd-marker">後からの追加も可能です！</span></span>
             </p>
             <p class="scAdd-desc">
               同じ科目の講座を
@@ -433,9 +433,15 @@
     font-size: 22px;
     font-weight: 700;
     font-style: italic;
+    line-height: 1.5;
     color: $blue;
-    // 黄色のマーカー線
+  }
+  // 黄色のマーカー線（インライン要素に引くので、折り返しても各行に付く）
+  .scAdd-marker {
+    padding: 0 2px;
     background: linear-gradient(transparent 65%, #ffe14d 65%);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
   }
   .scAdd-desc {
     margin: 0;
