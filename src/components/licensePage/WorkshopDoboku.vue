@@ -854,7 +854,7 @@
                   </td>
                 </tr>
                 <tr>
-                  <th><span class="-red">お得なキャンペーン</span></th>
+                  <th>割引・各種サポート</th>
                   <td>
                     ・
                     <a
@@ -862,16 +862,19 @@
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      LINEお友達登録
+                      LINE友だち登録
                     </a>
-                    で５００円割引キャンペーン（他割引と併用可）
+                    で
+                    <span class="-red">500円割引</span>
+                    <br />
+                    　（他の割引と併用可）
                     <br />
                     ・
-                    <span class="-red">【願書取り寄せサポート】</span>
+                    <span>願書取り寄せサポート</span>
                     あり
                     <br />
                     ・
-                    <span class="-red">【創業支援制度】</span>
+                    <span>創業支援制度</span>
                     あり
                   </td>
                 </tr>
@@ -992,7 +995,7 @@
                   </td>
                 </tr>
                 <tr>
-                  <th><span class="-red">お得なキャンペーン</span></th>
+                  <th>割引・各種サポート</th>
                   <td>
                     ・
                     <a
@@ -1000,16 +1003,19 @@
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      LINEお友達登録
+                      LINE友だち登録
                     </a>
-                    で５００円割引キャンペーン（他割引と併用可）
+                    で
+                    <span class="-red">500円割引</span>
+                    <br />
+                    　（他の割引と併用可）
                     <br />
                     ・
-                    <span class="-red">【願書取り寄せサポート】</span>
+                    <span>願書取り寄せサポート</span>
                     あり
                     <br />
                     ・
-                    <span class="-red">【創業支援制度】</span>
+                    <span>創業支援制度</span>
                     あり
                   </td>
                 </tr>
