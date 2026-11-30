@@ -64,7 +64,7 @@
               8月31日(土)～9月1日(日)9:30～17:00【終了】
             </p> -->
             <p class="workshop-border -none">
-              <b class="workshop-date">9月13日(日)</b>
+              <b class="workshop-date">9月12日(日)</b>
               <br />
               9:30～16:00
               <span>【受付中】</span>
