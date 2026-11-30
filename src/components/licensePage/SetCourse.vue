@@ -572,4 +572,15 @@
       font-size: 21px;
     }
   }
+
+  // 480px以下：「通常 ○○円 ▶」の下の行に、割引後の料金とバッジを回す
+  @media screen and (max-width: 480px) {
+    .scSet-price {
+      flex-wrap: wrap;
+    }
+    .scSet-after {
+      justify-content: center;
+      width: 100%;
+    }
+  }
 </style>
