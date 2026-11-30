@@ -223,11 +223,11 @@
   }
   .scArrow {
     color: $blue;
-    margin: 0 10px;
+    margin: 0 8px;
   }
   .scNew {
     color: $orange;
-    font-size: 34px;
+    font-size: 30px;
     font-weight: 700;
     line-height: 1.2;
   }
@@ -324,7 +324,8 @@
   }
   .scSet-price {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    white-space: nowrap;
     align-items: center;
     justify-content: flex-end;
     flex: 1;
@@ -341,7 +342,7 @@
     color: $gray;
   }
   .scBadge {
-    margin-left: 10px;
+    margin-left: 8px;
     padding: 4px 8px;
     font-size: 12px;
     font-weight: 700;
@@ -486,10 +487,11 @@
       font-size: 18px;
     }
     .scNew {
-      font-size: 28px;
+      font-size: 24px;
     }
     .scArrow {
-      margin: 0 6px;
+      margin: 0 4px;
+      font-size: 12px;
     }
 
     // セット行：上段にラベル＋プラン名、下段に料金
@@ -521,10 +523,12 @@
       margin: 0;
     }
     .scSet-normal {
-      font-size: 14px;
+      font-size: 12px;
     }
     .scBadge {
-      font-size: 11px;
+      margin-left: 6px;
+      padding: 3px 5px;
+      font-size: 10px;
     }
 
     .scTable {
