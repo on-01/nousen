@@ -310,7 +310,7 @@
             />
             <div class="prep-info">
               <p class="prep-catch">
-                <span>毎日の1問</span>で、第二次検定の<br /><span>実践力</span>を身につける！
+                <span>毎日の1問</span>で、<br class="prep-br-pc" />第二次検定の<span>実践力</span>を身につける！
               </p>
               <ul class="prep-spec">
                 <li><span class="prep-mark">◆</span> 問題数：全60問</li>
@@ -332,7 +332,7 @@
             />
             <div class="prep-info">
               <p class="prep-catch">
-                <span>過去問演習</span>で出題傾向と<br /><span>記述のポイント</span>を把握！
+                <span>過去問演習</span>で出題傾向と<br class="prep-br-pc" /><span>記述のポイント</span>を把握！
               </p>
               <ul class="prep-spec">
                 <li><span class="prep-mark">◆</span> 過去問：7年分</li>
