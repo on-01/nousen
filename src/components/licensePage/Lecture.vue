@@ -214,7 +214,7 @@
             />
             <div class="first-info">
               <p class="first-catch">
-                <span>毎日の1問</span>で、合格に必要な<span>基礎力</span>を身につける！
+                <span>毎日の1問</span>で、合格に必要な<br /><span>基礎力</span>を身につける！
               </p>
               <ul class="first-spec">
                 <li>◆ 問題数：全90問</li>
@@ -236,7 +236,7 @@
             />
             <div class="first-info">
               <p class="first-catch">
-                <span>過去問演習</span>で出題傾向と<span>重要ポイント</span>を把握！
+                <span>過去問演習</span>で出題傾向と<br /><span>重要ポイント</span>を把握！
               </p>
               <ul class="first-spec">
                 <li>◆ 過去問：5年分</li>
@@ -258,7 +258,7 @@
             />
             <div class="first-info">
               <p class="first-catch">
-                <span>100点満点</span>で<span>図書カード</span>をプレゼント！
+                <span>100点満点で</span><br /><span>図書カード</span>を<span>プレゼント！</span>
               </p>
               <ul class="first-spec">
                 <li>◆ 試験時間：50分</li>
@@ -281,7 +281,7 @@
             />
             <div class="first-info">
               <p class="first-catch">
-                <span>本試験</span>に向けた学習の<span>総仕上げ</span>！
+                <span>本試験</span>に向けた学習の<br /><span>総仕上</span>げ！
               </p>
               <ul class="first-spec">
                 <li>◆ 試験時間：130分</li>
@@ -593,7 +593,7 @@
 
   .first-body {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     @media print, screen and (max-width: 1000px) {
       display: block;
     }
@@ -638,11 +638,11 @@
   .first-spec {
     list-style: none;
     padding: 0;
-    margin: 10px 0 0;
+    margin: 8px 0 0;
     li {
       font-size: 16px;
       font-weight: 700;
-      line-height: 1.6;
+      line-height: 1.5;
       margin: 0;
       padding: 0;
     }
