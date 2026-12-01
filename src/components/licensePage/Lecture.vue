@@ -310,7 +310,7 @@
             />
             <div class="prep-info">
               <p class="prep-catch">
-                <span>毎日の1問</span>で、<br class="prep-br-pc" />第二次検定の<span>実践力</span>を身につける！
+                <span>毎日の1問</span>で、第二次検定の<br class="prep-br-pc" /><span>実践力</span>を身につける！
               </p>
               <ul class="prep-spec">
                 <li><span class="prep-mark">◆</span> 問題数：全60問</li>
@@ -595,7 +595,8 @@
     width: calc((100% - 20px) / 2);
     box-sizing: border-box;
     border: 1px solid #ddd;
-    border-radius: 6px;
+    border-radius: 12px;
+    overflow: hidden; // 見出し帯の背景を角丸に沿わせる
     padding: 20px;
     margin-top: 20px;
     @media print, screen and (max-width: 1000px) {
@@ -609,9 +610,15 @@
     font-weight: 700;
     color: #1262b2;
     text-align: center;
-    margin: 0 0 16px;
+    line-height: 1.5;
+    // カード上部いっぱいに薄い青の帯を敷く（カードの padding 分はみ出させる）
+    background: #f2f7fb;
+    padding: 10px 20px;
+    margin: -20px -20px 16px;
     @media print, screen and (max-width: 1000px) {
       font-size: 20px;
+      padding: 10px 16px;
+      margin: -16px -16px 16px;
     }
   }
 
@@ -654,7 +661,7 @@
     vertical-align: top;
     color: #000;
     background: #ffff8d;
-    border-radius: 4px;
+    border-radius: 8px;
     // メイリオは字形が行の上寄りに描画されるため、上を厚めにして見た目の上下中央に揃える
     padding: 10px 12px 7px;
     margin: 0;
