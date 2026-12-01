@@ -523,7 +523,8 @@
     font-size: 16px;
     font-weight: 700;
     line-height: 1.6;
-    margin: 20px 20px 0;
+    // 見出し帯の影(5px)とメイリオの字形の上下差を考慮し、下（カードまで）の見た目の余白と揃える
+    margin: 38px 20px 0;
     &::before,
     &::after {
       content: "";
@@ -539,7 +540,7 @@
     }
     @media print, screen and (max-width: 1000px) {
       width: 90%;
-      margin: 20px auto 0;
+      margin: 38px auto 0;
       &::before,
       &::after {
         flex-basis: 20px;
