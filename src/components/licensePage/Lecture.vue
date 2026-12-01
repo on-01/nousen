@@ -523,8 +523,8 @@
     font-size: 16px;
     font-weight: 700;
     line-height: 1.6;
-    // 見出し帯の影(5px)とメイリオの字形の上下差を考慮し、下（カードまで）の見た目の余白と揃える
-    margin: 38px 20px 0;
+    // 見出し帯の影(5px)とメイリオの字形の上下差を考慮し、上下の見た目の余白を約18pxで揃える
+    margin: 19px 20px 0;
     &::before,
     &::after {
       content: "";
@@ -540,7 +540,7 @@
     }
     @media print, screen and (max-width: 1000px) {
       width: 90%;
-      margin: 38px auto 0;
+      margin: 19px auto 0;
       &::before,
       &::after {
         flex-basis: 20px;
@@ -559,12 +559,13 @@
     flex-wrap: wrap;
     justify-content: space-between;
     padding: 0 20px;
-    margin-top: 10px;
+    // 各カードの margin-top(20px) と相殺し、リード文下の見た目の余白を約18pxにする
+    margin-top: -8px;
     @media print, screen and (max-width: 1000px) {
       display: block;
       width: 90%;
       padding: 0;
-      margin: 10px auto 0;
+      margin: -8px auto 0;
     }
   }
 
