@@ -217,8 +217,8 @@
                 <span>毎日の1問</span>で、合格に必要な<br /><span>基礎力</span>を身につける！
               </p>
               <ul class="first-spec">
-                <li>◆ 問題数：全90問</li>
-                <li>◆ 解答解説付き</li>
+                <li><span class="first-mark">◆</span> 問題数：全90問</li>
+                <li><span class="first-mark">◆</span> 解答解説付き</li>
               </ul>
             </div>
           </div>
@@ -239,8 +239,8 @@
                 <span>過去問演習</span>で出題傾向と<br /><span>重要ポイント</span>を把握！
               </p>
               <ul class="first-spec">
-                <li>◆ 過去問：5年分</li>
-                <li>◆ 解答解説付き</li>
+                <li><span class="first-mark">◆</span> 過去問：5年分</li>
+                <li><span class="first-mark">◆</span> 解答解説付き</li>
               </ul>
             </div>
           </div>
@@ -261,9 +261,9 @@
                 <span>100点満点で</span><br /><span>図書カード</span>を<span>プレゼント！</span>
               </p>
               <ul class="first-spec">
-                <li>◆ 試験時間：50分</li>
-                <li>◆ 問題数：全20問</li>
-                <li>◆ 解答解説付き</li>
+                <li><span class="first-mark">◆</span> 試験時間：50分</li>
+                <li><span class="first-mark">◆</span> 問題数：全20問</li>
+                <li><span class="first-mark">◆</span> 解答解説付き</li>
               </ul>
             </div>
           </div>
@@ -284,9 +284,9 @@
                 <span>本試験</span>に向けた学習の<br /><span>総仕上</span>げ！
               </p>
               <ul class="first-spec">
-                <li>◆ 試験時間：130分</li>
-                <li>◆ 問題数：全61問</li>
-                <li>◆ 解答解説付き</li>
+                <li><span class="first-mark">◆</span> 試験時間：130分</li>
+                <li><span class="first-mark">◆</span> 問題数：全61問</li>
+                <li><span class="first-mark">◆</span> 解答解説付き</li>
               </ul>
             </div>
           </div>
@@ -649,6 +649,9 @@
       line-height: 1.5;
       margin: 0;
       padding: 0;
+    }
+    .first-mark {
+      color: #1262b2;
     }
   }
 
