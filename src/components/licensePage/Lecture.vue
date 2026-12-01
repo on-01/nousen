@@ -201,7 +201,7 @@
 
       <p class="counterplan-title -top">第一次検定 試験対策</p>
       <p class="first-lead">
-        2級土木施工管理技士の第一次検定合格に向け、基礎学習から本試験対策まで充実した教材をご用意しています。
+        <span>2級土木施工管理技士の第一次検定合格に向け、基礎学習から本試験対策まで充実した教材をご用意しています。</span>
       </p>
       <div class="first-list">
         <div class="first-item">
@@ -214,7 +214,7 @@
             />
             <div class="first-info">
               <p class="first-catch">
-                <span>毎日の1問で、合格に必要な基礎力を身につける！</span>
+                <span>毎日の1問</span>で、合格に必要な<span>基礎力</span>を身につける！
               </p>
               <ul class="first-spec">
                 <li>◆ 問題数：全90問</li>
@@ -236,7 +236,7 @@
             />
             <div class="first-info">
               <p class="first-catch">
-                <span>過去問演習で出題傾向と重要ポイントを把握！</span>
+                <span>過去問演習</span>で出題傾向と<span>重要ポイント</span>を把握！
               </p>
               <ul class="first-spec">
                 <li>◆ 過去問：5年分</li>
@@ -258,7 +258,7 @@
             />
             <div class="first-info">
               <p class="first-catch">
-                <span>100点満点で図書カードをプレゼント！</span>
+                <span>100点満点</span>で<span>図書カード</span>をプレゼント！
               </p>
               <ul class="first-spec">
                 <li>◆ 試験時間：50分</li>
@@ -281,7 +281,7 @@
             />
             <div class="first-info">
               <p class="first-catch">
-                <span>本試験に向けた学習の総仕上げ！</span>
+                <span>本試験</span>に向けた学習の<span>総仕上げ</span>！
               </p>
               <ul class="first-spec">
                 <li>◆ 試験時間：130分</li>
@@ -517,14 +517,39 @@
 
   // 第一次検定 試験対策（2×2カード）
   .first-lead {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     font-size: 16px;
+    font-weight: 700;
     line-height: 1.6;
-    text-align: center;
     margin: 20px 20px 0;
+    &::before,
+    &::after {
+      content: "";
+      flex: 0 0 60px;
+      height: 2px;
+      background: #1262b2;
+    }
+    &::before {
+      margin-right: 16px;
+    }
+    &::after {
+      margin-left: 16px;
+    }
     @media print, screen and (max-width: 1000px) {
       width: 90%;
       margin: 20px auto 0;
-      text-align: left;
+      &::before,
+      &::after {
+        flex-basis: 20px;
+      }
+      &::before {
+        margin-right: 10px;
+      }
+      &::after {
+        margin-left: 10px;
+      }
     }
   }
 
@@ -558,6 +583,7 @@
   .first-head {
     font-size: 22px;
     font-weight: 700;
+    color: #1262b2;
     text-align: center;
     margin: 0 0 16px;
     @media print, screen and (max-width: 1000px) {
@@ -599,9 +625,13 @@
     font-size: 16px;
     font-weight: 700;
     line-height: 1.6;
+    color: #000;
+    background: #ffff8d;
+    border-radius: 4px;
+    padding: 8px 12px;
     margin: 0;
     span {
-      background: linear-gradient(transparent 55%, #ffff8d 55%);
+      color: red;
     }
   }
 
@@ -613,6 +643,8 @@
       font-size: 16px;
       font-weight: 700;
       line-height: 1.6;
+      margin: 0;
+      padding: 0;
     }
   }
 
