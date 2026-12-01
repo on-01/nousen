@@ -200,72 +200,98 @@
       </div>
 
       <p class="counterplan-title -top">第一次検定 試験対策</p>
-      <div class="lecture-section -counterplan">
-        <div class="counterplan-wrap">
-          <p class="counterplan-head">過去問5年分</p>
-          <img
-            class="counterplan-img -first"
-            src="../../assets/img/license_page/doboku_s/ichiji_kakomon.webp"
-            alt="2級土木施工管理技士 講習会 通信講座 web講座"
-          />
-          <p class="counterplan-text -yellow">過去問５年分を進呈（第一次検定）</p>
-          <p class="counterplan-text">
-            2級土木施工管理技士の合格を目指すうえで、過去問題の演習は欠かせません。
-            <br />
-            能センでは、過去5年分の過去問題・解答解説を受講生に進呈しています。
-            <br />
-            <br />
-            本試験の出題傾向をつかみ、重要ポイントを確認しながら実践力を高められる教材です。
+      <p class="first-lead">
+        2級土木施工管理技士の第一次検定合格に向け、基礎学習から本試験対策まで充実した教材をご用意しています。
+      </p>
+      <div class="first-list">
+        <div class="first-item">
+          <p class="first-head">第一次検定 1日1問</p>
+          <div class="first-body">
+            <img
+              class="first-img"
+              src="../../assets/img/license_page/doboku_s/ichiji_1nichi1mon.webp"
+              alt="2級土木施工管理技士 第一次検定 1日1問"
+            />
+            <div class="first-info">
+              <p class="first-catch">
+                <span>毎日の1問で、合格に必要な基礎力を身につける！</span>
+              </p>
+              <ul class="first-spec">
+                <li>◆ 問題数：全90問</li>
+                <li>◆ 解答解説付き</li>
+              </ul>
+            </div>
+          </div>
+          <p class="first-text">
+            2級土木施工管理技士の第一次検定対策として、能センが独自に作成した問題集です。毎日1問ずつ取り組むことで、重要知識の理解と定着を図ります。スキマ時間の学習や過去問演習前の基礎トレーニングにもおすすめです。
           </p>
         </div>
-        <div class="counterplan-wrap">
-          <p class="counterplan-head">一次検定 提出課題</p>
-          <img
-            class="counterplan-img -second"
-            src="../../assets/img/license_page/doboku_s/ichiji_teishutsu_kadai.webp"
-            alt="2級土木施工管理技士 講習会 通信講座 web講座"
-          />
-          <p class="counterplan-text -yellow">
-            100点満点で図書カードをプレゼント！
-          </p>
-          <p class="counterplan-text">
-            提出課題 / 解答解説
-            <br />
-            ◆ 実力診断としてご活用ください
-            <br />
-            ◆ 試験時間：50分
-            <br />
-            ◆ 問題数：全20問
-            <br />
-            問題を解きながら、現在の実力をチェックしてみましょう。
-            <br />
-            解答をご提出いただき、全問正解された方には<span>【図書カード】</span>をプレゼントいたします。
+        <div class="first-item">
+          <p class="first-head">過去問5年分</p>
+          <div class="first-body">
+            <img
+              class="first-img"
+              src="../../assets/img/license_page/doboku_s/ichiji_kakomon.webp"
+              alt="2級土木施工管理技士 第一次検定 過去問5年分"
+            />
+            <div class="first-info">
+              <p class="first-catch">
+                <span>過去問演習で出題傾向と重要ポイントを把握！</span>
+              </p>
+              <ul class="first-spec">
+                <li>◆ 過去問：5年分</li>
+                <li>◆ 解答解説付き</li>
+              </ul>
+            </div>
+          </div>
+          <p class="first-text">
+            2級土木施工管理技士の第一次検定対策として、過去5年分の試験問題と解答解説を受講生に進呈します。繰り返し問題を解くことで、出題傾向を把握し、重要分野の理解を深めます。
           </p>
         </div>
-        <div class="counterplan-wrap">
-          <p class="counterplan-head">一次検定 予想模擬試験</p>
-          <img
-            class="counterplan-img -third"
-            src="../../assets/img/license_page/doboku_s/ichiji_mogi_2kyu.webp"
-            alt="2級土木施工管理技士 講習会 通信講座 web講座"
-          />
-          <p class="counterplan-text -yellow">
-            一次試験の総仕上げ【予想模擬試験】
+        <div class="first-item">
+          <p class="first-head">第一次検定 提出課題</p>
+          <div class="first-body">
+            <img
+              class="first-img"
+              src="../../assets/img/license_page/doboku_s/ichiji_teishutsu_kadai.webp"
+              alt="2級土木施工管理技士 第一次検定 提出課題"
+            />
+            <div class="first-info">
+              <p class="first-catch">
+                <span>100点満点で図書カードをプレゼント！</span>
+              </p>
+              <ul class="first-spec">
+                <li>◆ 試験時間：50分</li>
+                <li>◆ 問題数：全20問</li>
+                <li>◆ 解答解説付き</li>
+              </ul>
+            </div>
+          </div>
+          <p class="first-text">
+            第一次検定の学習成果を確認し、現在の理解度や苦手分野を把握するための実力診断課題です。解答をご提出いただき、全問正解された方には図書カードをプレゼントします。
           </p>
-          <p class="counterplan-text">
-            模擬試験/解答解説
-            <br />
-            ◆ 学習の総仕上げとして実施してください
-            <br />
-            ◆ 試験時間：130分
-            <br />
-            ◆ 問題数：全61問
-            <br />
-            最新の本試験出題傾向を徹底分析した一次試験対策の予想問題を、解答解説付きでご提供します。
-            <br />
-            一次試験完全突破を目指す最終ステージの模擬試験です！
-            <br />
-            この予想問題をしっかり解いて、自信を持って試験に臨みましょう。
+        </div>
+        <div class="first-item">
+          <p class="first-head">第一次検定 予想模擬試験</p>
+          <div class="first-body">
+            <img
+              class="first-img"
+              src="../../assets/img/license_page/doboku_s/ichiji_mogi_2kyu.webp"
+              alt="2級土木施工管理技士 第一次検定 予想模擬試験"
+            />
+            <div class="first-info">
+              <p class="first-catch">
+                <span>本試験に向けた学習の総仕上げ！</span>
+              </p>
+              <ul class="first-spec">
+                <li>◆ 試験時間：130分</li>
+                <li>◆ 問題数：全61問</li>
+                <li>◆ 解答解説付き</li>
+              </ul>
+            </div>
+          </div>
+          <p class="first-text">
+            2級土木施工管理技士の第一次検定の出題傾向を分析した、能センオリジナルの予想模擬試験です。本試験前の実力確認や時間配分の練習、苦手分野の最終確認にご活用いただけます。
           </p>
         </div>
       </div>
@@ -487,6 +513,113 @@
     .counterplan-img.-second {
       width: 63%;
     }
+  }
+
+  // 第一次検定 試験対策（2×2カード）
+  .first-lead {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+    margin: 20px 20px 0;
+    @media print, screen and (max-width: 1000px) {
+      width: 90%;
+      margin: 20px auto 0;
+      text-align: left;
+    }
+  }
+
+  .first-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 10px;
+    @media print, screen and (max-width: 1000px) {
+      display: block;
+      width: 90%;
+      padding: 0;
+      margin: 10px auto 0;
+    }
+  }
+
+  .first-item {
+    width: calc((100% - 20px) / 2);
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin-top: 20px;
+    @media print, screen and (max-width: 1000px) {
+      width: 100%;
+      padding: 16px;
+    }
+  }
+
+  .first-head {
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 0 16px;
+    @media print, screen and (max-width: 1000px) {
+      font-size: 20px;
+    }
+  }
+
+  .first-body {
+    display: flex;
+    align-items: center;
+    @media print, screen and (max-width: 1000px) {
+      display: block;
+    }
+  }
+
+  .first-img {
+    display: block;
+    width: 52%;
+    height: auto;
+    flex-shrink: 0;
+    @media print, screen and (max-width: 1000px) {
+      width: 100%;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+  }
+
+  .first-info {
+    flex: 1;
+    min-width: 0;
+    padding-left: 16px;
+    @media print, screen and (max-width: 1000px) {
+      padding-left: 0;
+      margin-top: 12px;
+    }
+  }
+
+  .first-catch {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin: 0;
+    span {
+      background: linear-gradient(transparent 55%, #ffff8d 55%);
+    }
+  }
+
+  .first-spec {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    li {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.6;
+    }
+  }
+
+  .first-text {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 14px 0 0;
   }
 
   .counterplan-title {
