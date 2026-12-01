@@ -628,18 +628,21 @@
     color: #000;
     background: #ffff8d;
     border-radius: 4px;
-    padding: 8px 12px;
+    // メイリオは字形が行の上寄りに描画されるため、上を厚めにして見た目の上下中央に揃える
+    padding: 10px 12px 7px;
     margin: 0;
     span {
       color: red;
     }
   }
 
-  .first-spec {
+  // 下部の旧 li 指定（display:flex / li:not(:first-of-type) の margin-top:40px）を打ち消すため詳細度を上げる
+  .first-list .first-spec {
     list-style: none;
     padding: 0;
     margin: 8px 0 0;
     li {
+      display: block;
       font-size: 16px;
       font-weight: 700;
       line-height: 1.5;
