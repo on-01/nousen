@@ -199,165 +199,187 @@
         </div>
       </div>
 
-      <p class="counterplan-title -top">第一次検定 試験対策</p>
-      <p class="first-lead">
+      <h2 class="counterplan-title -top">第一次検定 試験対策</h2>
+      <p class="prep-lead">
         <span>2級土木施工管理技士の第一次検定合格に向け、基礎学習から本試験対策まで充実した教材をご用意しています。</span>
       </p>
-      <div class="first-list">
-        <div class="first-item">
-          <p class="first-head">第一次検定 1日1問</p>
-          <div class="first-body">
+      <div class="prep-list">
+        <div class="prep-item">
+          <h3 class="prep-head">第一次検定 1日1問</h3>
+          <div class="prep-body">
             <img
-              class="first-img"
+              class="prep-img"
               src="../../assets/img/license_page/doboku_s/ichiji_1nichi1mon.webp"
               alt="2級土木施工管理技士 第一次検定 1日1問"
             />
-            <div class="first-info">
-              <p class="first-catch">
-                <span>毎日の1問</span>で、合格に必要な<br /><span>基礎力</span>を身につける！
+            <div class="prep-info">
+              <p class="prep-catch">
+                <span>毎日の1問</span>で、合格に必要な<br class="prep-br-pc" /><span>基礎力</span>を身につける！
               </p>
-              <ul class="first-spec">
-                <li><span class="first-mark">◆</span> 問題数：全90問</li>
-                <li><span class="first-mark">◆</span> 解答解説付き</li>
+              <ul class="prep-spec">
+                <li><span class="prep-mark">◆</span> 問題数：全90問</li>
+                <li><span class="prep-mark">◆</span> 解答解説付き</li>
               </ul>
             </div>
           </div>
-          <p class="first-text">
+          <p class="prep-text">
             2級土木施工管理技士の第一次検定対策として、能センが独自に作成した問題集です。毎日1問ずつ取り組むことで、重要知識の理解と定着を図ります。スキマ時間の学習や過去問演習前の基礎トレーニングにもおすすめです。
           </p>
         </div>
-        <div class="first-item">
-          <p class="first-head">過去問5年分</p>
-          <div class="first-body">
+        <div class="prep-item">
+          <h3 class="prep-head">過去問5年分</h3>
+          <div class="prep-body">
             <img
-              class="first-img"
+              class="prep-img"
               src="../../assets/img/license_page/doboku_s/ichiji_kakomon.webp"
               alt="2級土木施工管理技士 第一次検定 過去問5年分"
             />
-            <div class="first-info">
-              <p class="first-catch">
-                <span>過去問演習</span>で出題傾向と<br /><span>重要ポイント</span>を把握！
+            <div class="prep-info">
+              <p class="prep-catch">
+                <span>過去問演習</span>で出題傾向と<br class="prep-br-pc" /><span>重要ポイント</span>を把握！
               </p>
-              <ul class="first-spec">
-                <li><span class="first-mark">◆</span> 過去問：5年分</li>
-                <li><span class="first-mark">◆</span> 解答解説付き</li>
+              <ul class="prep-spec">
+                <li><span class="prep-mark">◆</span> 過去問：5年分</li>
+                <li><span class="prep-mark">◆</span> 解答解説付き</li>
               </ul>
             </div>
           </div>
-          <p class="first-text">
+          <p class="prep-text">
             2級土木施工管理技士の第一次検定対策として、過去5年分の試験問題と解答解説を受講生に進呈します。繰り返し問題を解くことで、出題傾向を把握し、重要分野の理解を深めます。
           </p>
         </div>
-        <div class="first-item">
-          <p class="first-head">第一次検定 提出課題</p>
-          <div class="first-body">
+        <div class="prep-item">
+          <h3 class="prep-head">第一次検定 提出課題</h3>
+          <div class="prep-body">
             <img
-              class="first-img"
+              class="prep-img"
               src="../../assets/img/license_page/doboku_s/ichiji_teishutsu_kadai.webp"
               alt="2級土木施工管理技士 第一次検定 提出課題"
             />
-            <div class="first-info">
-              <p class="first-catch">
-                <span>100点満点で</span><br /><span>図書カード</span>を<span>プレゼント！</span>
+            <div class="prep-info">
+              <p class="prep-catch">
+                <span>100点満点で</span><br class="prep-br-pc" /><span>図書カード</span>を<span>プレゼント！</span>
               </p>
-              <ul class="first-spec">
-                <li><span class="first-mark">◆</span> 試験時間：50分</li>
-                <li><span class="first-mark">◆</span> 問題数：全20問</li>
-                <li><span class="first-mark">◆</span> 解答解説付き</li>
+              <ul class="prep-spec">
+                <li><span class="prep-mark">◆</span> 試験時間：50分</li>
+                <li><span class="prep-mark">◆</span> 問題数：全20問</li>
+                <li><span class="prep-mark">◆</span> 解答解説付き</li>
               </ul>
             </div>
           </div>
-          <p class="first-text">
+          <p class="prep-text">
             第一次検定の学習成果を確認し、現在の理解度や苦手分野を把握するための実力診断課題です。解答をご提出いただき、全問正解された方には図書カードをプレゼントします。
           </p>
         </div>
-        <div class="first-item">
-          <p class="first-head">第一次検定 予想模擬試験</p>
-          <div class="first-body">
+        <div class="prep-item">
+          <h3 class="prep-head">第一次検定 予想模擬試験</h3>
+          <div class="prep-body">
             <img
-              class="first-img"
+              class="prep-img"
               src="../../assets/img/license_page/doboku_s/ichiji_mogi_2kyu.webp"
               alt="2級土木施工管理技士 第一次検定 予想模擬試験"
             />
-            <div class="first-info">
-              <p class="first-catch">
-                <span>本試験</span>に向けた学習の<br /><span>総仕上</span>げ！
+            <div class="prep-info">
+              <p class="prep-catch">
+                <span>本試験</span>に向けた学習の<br class="prep-br-pc" /><span>総仕上</span>げ！
               </p>
-              <ul class="first-spec">
-                <li><span class="first-mark">◆</span> 試験時間：130分</li>
-                <li><span class="first-mark">◆</span> 問題数：全61問</li>
-                <li><span class="first-mark">◆</span> 解答解説付き</li>
+              <ul class="prep-spec">
+                <li><span class="prep-mark">◆</span> 試験時間：130分</li>
+                <li><span class="prep-mark">◆</span> 問題数：全61問</li>
+                <li><span class="prep-mark">◆</span> 解答解説付き</li>
               </ul>
             </div>
           </div>
-          <p class="first-text">
+          <p class="prep-text">
             2級土木施工管理技士の第一次検定の出題傾向を分析した、能センオリジナルの予想模擬試験です。本試験前の実力確認や時間配分の練習、苦手分野の最終確認にご活用いただけます。
           </p>
         </div>
       </div>
-      <p class="counterplan-title">第二次検定 試験対策</p>
-      <div class="lecture-section -counterplan2">
-        <div class="counterplan-wrap">
-          <p class="counterplan-head">最短１日！ 施工経験記述の通信添削</p>
-          <img
-            class="counterplan-img -first"
-            src="../../assets/img/license_page/doboku_s/keikenkijutsu_tensaku.webp"
-            alt="2級土木施工管理技士 講習会 通信講座 web講座"
-          />
-          <div class="counterplan-text-wrap">
-            <p class="counterplan-text -yellow">
-              専門講師が記述式の第二次検定を添削指導します！
-            </p>
-            <p class="counterplan-text">
-              <span>二次コースの特長</span>
-              <br />
-              <span>&emsp;・講座料金に添削1回分が含まれる</span>
-              <br />
-              &emsp;追加添削は1回2,750円（税込）。
-              <br />
-              <span>&emsp;・専用プリントで簡単対応</span>
-              <br />
-              &emsp;指定テンプレートに記述して提出。
-              <br />
-              <span>&emsp;・最短1日でフィードバック</span>
-              <br />
-              &emsp;丁寧な修正とアドバイスで効率的に高得点を狙えます。
-              <br />
-              他社では添削費用が別途かかる場合も。PDF提出なら
-              <span>最短1日</span>
-              で返却可能です。
-            </p>
-            <p class="counterplan-text -yellow">経験記述添削のみのサービス</p>
-            <p class="counterplan-text">
-              講座なしで添削を希望する方向け。
-              <br />
-              <span>・料金：3,800円（税込4,180円）</span>
-              <br />
-              <span>&emsp;・内容：添削1回＋二次試験対応テキスト</span>
-              <br />
-              &emsp;土木・鋼構造物塗装・薬液注入の全種別対応。
-              <br />
-            </p>
+      <h2 class="counterplan-title">2級土木施工管理技士 第二次検定 試験対策</h2>
+      <p class="prep-lead">
+        <span>2級土木施工管理技士の第二次検定合格に向け、記述問題の演習から施工経験記述対策までサポートします。</span>
+      </p>
+      <div class="prep-list">
+        <div class="prep-item">
+          <h3 class="prep-head">第二次検定 1日1問</h3>
+          <div class="prep-body">
+            <img
+              class="prep-img"
+              src="../../assets/img/license_page/doboku_s/niji_1nichi1mon.webp"
+              alt="2級土木施工管理技士 第二次検定 1日1問 全60問 解答解説付き"
+            />
+            <div class="prep-info">
+              <p class="prep-catch">
+                <span>毎日の1問</span>で、第二次検定の<br /><span>実践力</span>を身につける！
+              </p>
+              <ul class="prep-spec">
+                <li><span class="prep-mark">◆</span> 問題数：全60問</li>
+                <li><span class="prep-mark">◆</span> 解答解説付き</li>
+              </ul>
+            </div>
           </div>
+          <p class="prep-text">
+            2級土木施工管理技士の第二次検定対策として、能センが独自に作成した問題集です。記述・語句・計算問題を毎日1問ずつ演習することで、知識の定着と実践力の向上を図ります。
+          </p>
         </div>
-        <div class="counterplan-wrap">
-          <p class="counterplan-head">過去問7年分</p>
-          <img
-            class="counterplan-img -second"
-            src="../../assets/img/license_page/doboku_s/doboku_niji_kakomon7.webp"
-            alt="2級土木施工管理技士 講習会 通信講座 web講座"
-          />
-          <div class="counterplan-text-wrap">
-            <p class="counterplan-text -yellow">過去問7年分を進呈（第二次検定）</p>
-            <p class="counterplan-text">
-              2級土木施工管理技士の第二次検定に合格するためには、過去問題を通じて出題傾向や記述のポイントをつかむことが重要です。
-              <br />
-              能センでは、過去7年分の過去問題・解答解説を受講生に進呈しています。
-              <br />
-              <br />
-              本試験の傾向を確認しながら、知識問題や施工経験記述の対策にご活用ください。
-            </p>
+        <div class="prep-item">
+          <h3 class="prep-head">過去問7年分</h3>
+          <div class="prep-body">
+            <img
+              class="prep-img"
+              src="../../assets/img/license_page/doboku_s/doboku_niji_kakomon7.webp"
+              alt="2級土木施工管理技士 第二次検定 過去問7年分 解答解説付き"
+            />
+            <div class="prep-info">
+              <p class="prep-catch">
+                <span>過去問演習</span>で出題傾向と<br /><span>記述のポイント</span>を把握！
+              </p>
+              <ul class="prep-spec">
+                <li><span class="prep-mark">◆</span> 過去問：7年分</li>
+                <li><span class="prep-mark">◆</span> 解答解説付き</li>
+              </ul>
+            </div>
           </div>
+          <p class="prep-text">
+            2級土木施工管理技士の第二次検定対策として、過去7年分の試験問題と解答解説を受講生に進呈します。出題傾向や重要ポイントを把握し、知識問題や記述問題の対策にご活用いただけます。
+          </p>
+        </div>
+        <div class="prep-item -wide">
+          <h3 class="prep-head">最短1日！施工経験記述の通信添削</h3>
+          <div class="prep-body">
+            <img
+              class="prep-img"
+              src="../../assets/img/license_page/doboku_s/keikenkijutsu_tensaku.webp"
+              alt="2級土木施工管理技士 第二次検定 施工経験記述の通信添削 PDF提出で最短1日返却"
+            />
+            <div class="prep-info">
+              <p class="prep-catch">
+                <span>専門講師</span>が<span>施工経験記述</span>を添削指導します！
+              </p>
+              <div class="prep-cols">
+                <div class="prep-col">
+                  <p class="prep-subhead">二次コースの特長</p>
+                  <ul class="prep-spec">
+                    <li><span class="prep-mark">◆</span> 講座料金に添削1回分を含む</li>
+                    <li><span class="prep-mark">◆</span> 追加添削：1回2,750円（税込）</li>
+                    <li><span class="prep-mark">◆</span> 専用プリントで簡単に提出</li>
+                    <li><span class="prep-mark">◆</span> PDF提出なら最短1日で返却可能</li>
+                  </ul>
+                </div>
+                <div class="prep-col">
+                  <p class="prep-subhead">経験記述添削のみのサービス</p>
+                  <ul class="prep-spec">
+                    <li><span class="prep-mark">◆</span> 料金：4,180円（税込）</li>
+                    <li><span class="prep-mark">◆</span> 内容：添削1回＋二次試験対応テキスト</li>
+                    <li><span class="prep-mark">◆</span> 講座受講なしでも利用可能</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="prep-text">
+            専門講師による丁寧な添削とアドバイスで、施工経験記述対策をサポートします。土木・鋼構造物塗装・薬液注入の全種別に対応しています。
+          </p>
         </div>
       </div>
     </div>
@@ -515,8 +537,8 @@
     }
   }
 
-  // 第一次検定 試験対策（2×2カード）
-  .first-lead {
+  // 第一次・第二次検定 試験対策（教材カード共通）
+  .prep-lead {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -554,7 +576,7 @@
     }
   }
 
-  .first-list {
+  .prep-list {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -569,7 +591,7 @@
     }
   }
 
-  .first-item {
+  .prep-item {
     width: calc((100% - 20px) / 2);
     box-sizing: border-box;
     border: 1px solid #ddd;
@@ -582,7 +604,7 @@
     }
   }
 
-  .first-head {
+  .prep-head {
     font-size: 22px;
     font-weight: 700;
     color: #1262b2;
@@ -593,7 +615,7 @@
     }
   }
 
-  .first-body {
+  .prep-body {
     display: flex;
     align-items: flex-start;
     @media print, screen and (max-width: 1000px) {
@@ -601,7 +623,7 @@
     }
   }
 
-  .first-img {
+  .prep-img {
     display: block;
     width: 52%;
     height: auto;
@@ -613,7 +635,7 @@
     }
   }
 
-  .first-info {
+  .prep-info {
     flex: 1;
     min-width: 0;
     padding-left: 16px;
@@ -623,10 +645,13 @@
     }
   }
 
-  .first-catch {
+  .prep-catch {
     font-size: 16px;
     font-weight: 700;
     line-height: 1.6;
+    // 帯の幅は文字量に合わせる
+    display: inline-block;
+    vertical-align: top;
     color: #000;
     background: #ffff8d;
     border-radius: 4px;
@@ -636,10 +661,16 @@
     span {
       color: red;
     }
+    // スマホ時は改行しない
+    .prep-br-pc {
+      @media print, screen and (max-width: 1000px) {
+        display: none;
+      }
+    }
   }
 
   // 下部の旧 li 指定（display:flex / li:not(:first-of-type) の margin-top:40px）を打ち消すため詳細度を上げる
-  .first-list .first-spec {
+  .prep-list .prep-spec {
     list-style: none;
     padding: 0;
     margin: 8px 0 0;
@@ -651,12 +682,59 @@
       margin: 0;
       padding: 0;
     }
-    .first-mark {
+    .prep-mark {
       color: #1262b2;
     }
   }
 
-  .first-text {
+  // 横幅いっぱいのカード（通信添削）
+  .prep-item.-wide {
+    width: 100%;
+    .prep-img {
+      // 2列カードの画像と同じ表示幅にする（カード内幅の約26%）
+      width: calc((100% - 60px) * 0.26);
+      @media print, screen and (max-width: 1000px) {
+        width: 100%;
+      }
+    }
+  }
+
+  .prep-cols {
+    display: flex;
+    margin-top: 12px;
+    @media print, screen and (max-width: 1000px) {
+      display: block;
+    }
+  }
+
+  .prep-col {
+    flex: 1;
+    min-width: 0;
+    & + & {
+      border-left: 1px solid #ddd;
+      padding-left: 20px;
+      margin-left: 20px;
+      @media print, screen and (max-width: 1000px) {
+        border-left: none;
+        padding-left: 0;
+        margin-left: 0;
+        margin-top: 12px;
+      }
+    }
+    .prep-spec {
+      margin-top: 4px;
+    }
+  }
+
+  .prep-subhead {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    color: #1262b2;
+    margin: 0;
+  }
+
+  .prep-text {
     font-size: 16px;
     line-height: 1.6;
     margin: 14px 0 0;
