@@ -431,7 +431,6 @@
             <br />
             <b class="hayaben_red">無料の先行学習特典</b>です。
           </p>
-          <p class="hayaben-condition">対象者・視聴開始条件：要確認</p>
         </div>
       </div>
       <table class="hayaben-table">
@@ -460,7 +459,6 @@
         最新年度＋前年度の講義動画
         <br />
         <b>合計 約35時間</b>
-        <span class="hayaben-total-note">※対象コースは要確認</span>
       </p>
       <div class="hayaben-body">
         <p class="hayaben-note">視聴期間中は何度でも繰り返し視聴できます。</p>
@@ -746,6 +744,7 @@
                 <br />
                 建築・躯体・仕上げの全種別対応
                 <br />
+                <br />
                 ※🎓
                 <span>GO!資格 合格応援制度</span>
                 は対象外になります
@@ -824,45 +823,26 @@
                   </td>
                 </tr>
                 <tr>
-                  <th>
-                    <span class="-red">
-                      建設業を応援しよう
-                      <br />
-                      （冊子・パンフレット）
-                    </span>
-                  </th>
+                  <th>建設業関連冊子</th>
                   <td>
-                    ご希望の方に進呈
+                    ご希望の方に
+                    <span class="-red">無料プレゼント</span>
                     <br />
-                    ■みんなの建設業Q&A50
+                    ・みんなの建設業Q&A50
                     <br />
-                    ■建設産業ガイドブック等
+                    ・建設産業ガイドブック等
                   </td>
                 </tr>
                 <tr>
-                  <th>サポート体制</th>
+                  <th>学習サポート</th>
                   <td>
-                    ・会場でのご質問対応
+                    <span class="-red">・勉強フォローアップサービスあり</span>
                     <br />
-                    ・メール・お電話でも質問対応
+                    ・講習会場・メール・電話での質問対応
                     <br />
-                    ・当日欠席してもオンライン通信講座に無料振替
+                    ・欠席時はオンライン通信講座へ無料振替
                     <br />
-                    ・万が一不合格の場合は
-                    <span>再受講割引が適用</span>
-                  </td>
-                </tr>
-                <tr>
-                  <th>勉強を続けられる工夫</th>
-                  <td>
-                    ・
-                    <span class="-red">勉強フォローアップサービスあり</span>
-                    <br />
-                    ・講習会場でのご質問対応。メール・お電話でも対応いたします
-                    <br />
-                    ・当日欠席しても安心！オンライン講座に無料振替ができます！
-                    <br />
-                    ・万が一不合格の場合は
+                    ・不合格時は
                     <span>再受講割引制度</span>
                     が適用
                   </td>
@@ -882,7 +862,7 @@
                   </td>
                 </tr>
                 <tr>
-                  <th><span class="-red">お得なキャンペーン</span></th>
+                  <th>割引・各種サポート</th>
                   <td>
                     ・
                     <a
@@ -890,16 +870,19 @@
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      LINEお友達登録
+                      LINE友だち登録
                     </a>
-                    で５００円割引キャンペーン（他割引と併用可）
+                    で
+                    <span class="-red">500円割引</span>
+                    <br />
+                    　（他の割引と併用可）
                     <br />
                     ・
-                    <span class="-red">【願書取り寄せサポート】</span>
+                    <span>願書取り寄せサポート</span>
                     あり
                     <br />
                     ・
-                    <span class="-red">【創業支援制度】</span>
+                    <span>創業支援制度</span>
                     あり
                   </td>
                 </tr>
@@ -974,51 +957,28 @@
                   </td>
                 </tr>
                 <tr>
-                  <th>
-                    <span class="-red">
-                      建設業を応援しよう
-                      <br />
-                      （冊子・パンフレット）
-                    </span>
-                  </th>
+                  <th>建設業関連冊子</th>
                   <td>
-                    ご希望の方に進呈
+                    ご希望の方に
+                    <span class="-red">無料プレゼント</span>
                     <br />
-                    ■みんなの建設業Q&A50
+                    ・みんなの建設業Q&A50
                     <br />
-                    ■建設産業ガイドブック等
+                    ・建設産業ガイドブック等
                   </td>
                 </tr>
                 <tr>
-                  <th>サポート体制</th>
+                  <th>学習サポート</th>
                   <td>
-                    ・過去に撮影した動画が見放題
+                    <span class="-red">・勉強フォローアップサービスあり</span>
                     <br />
-                    ・メール・お電話で質問対応
+                    ・メール・電話での質問対応
                     <br />
-                    ・万が一不合格の場合は
-                    <span>再受講割引が適用</span>
+                    ・過去に撮影した講義動画も見放題
                     <br />
-                    &emsp;
-                  </td>
-                </tr>
-                <tr>
-                  <th>勉強を続けられる工夫</th>
-                  <td>
-                    ・
-                    <span class="-red">勉強フォローアップサービスあり</span>
-                    <br />
-                    ・過去に撮影した動画が全て見放題
-                    <br />
-                    ・万が一不合格の場合は
+                    ・不合格時は
                     <span>再受講割引制度</span>
                     が適用
-                    <br />
-                    &emsp;
-                    <br />
-                    &emsp;
-                    <br />
-                    &emsp;
                   </td>
                 </tr>
                 <tr>
@@ -1036,7 +996,7 @@
                   </td>
                 </tr>
                 <tr>
-                  <th><span class="-red">お得なキャンペーン</span></th>
+                  <th>割引・各種サポート</th>
                   <td>
                     ・
                     <a
@@ -1044,16 +1004,19 @@
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      LINEお友達登録
+                      LINE友だち登録
                     </a>
-                    で５００円割引キャンペーン（他割引と併用可）
+                    で
+                    <span class="-red">500円割引</span>
+                    <br />
+                    　（他の割引と併用可）
                     <br />
                     ・
-                    <span class="-red">【願書取り寄せサポート】</span>
+                    <span>願書取り寄せサポート</span>
                     あり
                     <br />
                     ・
-                    <span class="-red">【創業支援制度】</span>
+                    <span>創業支援制度</span>
                     あり
                   </td>
                 </tr>
@@ -1925,7 +1888,7 @@
   .hayaben-body {
     text-align: center;
   }
-  // 説明文と条件の枠を左端で揃える
+  // 説明文を左揃えのまま中央に配置
   .hayaben-inner {
     display: inline-block;
     text-align: left;
@@ -1941,15 +1904,6 @@
     text-align: left;
     font-size: 17px;
     font-weight: 700;
-  }
-  .hayaben-condition {
-    display: inline-block;
-    margin: 12px 0 0;
-    padding: 4px 10px;
-    border: 1px dashed #000;
-    color: #000;
-    font-size: 14px;
-    font-weight: 600;
   }
   .hayaben-sp {
     display: none;
@@ -1988,13 +1942,6 @@
       line-height: 1.3;
     }
   }
-  .hayaben-total-note {
-    display: block;
-    margin-top: 2px;
-    color: #000;
-    font-size: 14px;
-    font-weight: 600;
-  }
   @media print, screen and (max-width: 560px) {
     .hayaben-box {
       padding: 0 16px;
@@ -2005,9 +1952,6 @@
     .hayaben-lead,
     .hayaben-note {
       font-size: 15px;
-    }
-    .hayaben-condition {
-      font-size: 12px;
     }
     .hayaben-sp {
       display: inline;
@@ -2024,9 +1968,6 @@
       b {
         font-size: 24px;
       }
-    }
-    .hayaben-total-note {
-      font-size: 12px;
     }
   }
   .workshop-advisor-img {
