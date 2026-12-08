@@ -258,7 +258,7 @@
             />
             <div class="prep-info">
               <p class="prep-catch">
-                <span>100点満点で</span><br class="prep-br-pc" /><span>図書カード</span>を<span>プレゼント！</span>
+                <span>100点満点で</span><br class="prep-br-pc" /><span>QUOカード</span>を<span>プレゼント！</span>
               </p>
               <ul class="prep-spec">
                 <li><span class="prep-mark">◆</span> 試験時間：50分</li>
@@ -268,7 +268,7 @@
             </div>
           </div>
           <p class="prep-text">
-            第一次検定の学習成果を確認し、現在の理解度や苦手分野を把握するための実力診断課題です。解答をご提出いただき、全問正解された方には図書カードをプレゼントします。
+            第一次検定の学習成果を確認し、現在の理解度や苦手分野を把握するための実力診断課題です。解答をご提出いただき、全問正解された方にはQUOカードをプレゼントします。
           </p>
         </div>
         <div class="prep-item">
