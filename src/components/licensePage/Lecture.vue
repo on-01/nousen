@@ -466,9 +466,9 @@
 
   .book-wrap.-left {
     img {
-      width: 40%;
+      width: 47%;
       @media print, screen and (max-width: 1000px) {
-        width: 50%;
+        width: 56%;
       }
     }
   }
