@@ -295,7 +295,7 @@
           </p>
         </div>
       </div>
-      <h2 class="counterplan-title">2級土木施工管理技士 第二次検定 試験対策</h2>
+      <h2 class="counterplan-title">第二次検定 試験対策</h2>
       <p class="prep-lead">
         <span>2級土木施工管理技士の第二次検定合格に向け、記述問題の演習から施工経験記述対策までサポートします。</span>
       </p>
