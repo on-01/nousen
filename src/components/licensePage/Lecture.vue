@@ -195,6 +195,7 @@
             本テキストでは、本試験の出題傾向を徹底分析し、重要テーマを体系的に整理。実際の現場経験をもとに、「使える表現」「減点されない書き方」を具体的に紹介します。
             <br />
             <!-- <span>※令和8年度更新版は1月中旬の発送になります。</span> -->
+            ※2月上旬の発送になります。
           </p>
         </div>
       </div>
@@ -258,7 +259,7 @@
             />
             <div class="prep-info">
               <p class="prep-catch">
-                <span>100点満点で</span><br class="prep-br-pc" /><span>図書カード</span>を<span>プレゼント！</span>
+                <span>100点満点で</span><br class="prep-br-pc" /><span>QUOカード</span>を<span>プレゼント！</span>
               </p>
               <ul class="prep-spec">
                 <li><span class="prep-mark">◆</span> 試験時間：50分</li>
@@ -268,7 +269,7 @@
             </div>
           </div>
           <p class="prep-text">
-            第一次検定の学習成果を確認し、現在の理解度や苦手分野を把握するための実力診断課題です。解答をご提出いただき、全問正解された方には図書カードをプレゼントします。
+            第一次検定の学習成果を確認し、現在の理解度や苦手分野を把握するための実力診断課題です。解答をご提出いただき、全問正解された方にはQUOカードをプレゼントします。
           </p>
         </div>
         <div class="prep-item">
@@ -295,7 +296,7 @@
           </p>
         </div>
       </div>
-      <h2 class="counterplan-title">2級土木施工管理技士 第二次検定 試験対策</h2>
+      <h2 class="counterplan-title">第二次検定 試験対策</h2>
       <p class="prep-lead">
         <span>2級土木施工管理技士の第二次検定合格に向け、記述問題の演習から施工経験記述対策までサポートします。</span>
       </p>
@@ -466,9 +467,11 @@
 
   .book-wrap.-left {
     img {
-      width: 40%;
+      width: 46%;
+      margin: -1.15% auto -0.71%;
       @media print, screen and (max-width: 1000px) {
-        width: 50%;
+        width: 54.8%;
+        margin: -1.37% auto -0.84%;
       }
     }
   }

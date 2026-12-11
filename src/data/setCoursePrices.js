@@ -24,7 +24,7 @@ export default {
     },
     // 2級建築施工管理技士（KenchikuS.vue）
     kenchikuS: {
-      school: { set: 46200, first: 36300, second: 18700 },
+      school: { set: 46200, first: 36300, second: 19800 },
       online: { set: 44000, first: 33000, second: 19800 },
     },
     // 1級建築施工管理技士（KenchikuF.vue）
@@ -34,8 +34,8 @@ export default {
     },
     // 2級電気工事施工管理技士（DenkikoujiS.vue）
     denkikoujiS: {
-      school: { set: 46200, first: 37400, second: 18150 },
-      online: { set: 44000, first: 34100, second: 19800 },
+      school: { set: 46200, first: 36300, second: 19800 },
+      online: { set: 44000, first: 33000, second: 19800 },
     },
   },
 };
