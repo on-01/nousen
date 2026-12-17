@@ -635,12 +635,12 @@
 
   .prep-img {
     display: block;
-    width: 52%;
+    width: 60%;
     height: auto;
     flex-shrink: 0;
     @media print, screen and (max-width: 1000px) {
       width: 100%;
-      max-width: 400px;
+      max-width: 460px;
       margin: 0 auto;
     }
   }
@@ -701,8 +701,8 @@
   .prep-item.-wide {
     width: 100%;
     .prep-img {
-      // 2列カードの画像と同じ表示幅にする（カード内幅の約26%）
-      width: calc((100% - 60px) * 0.26);
+      // 2列カードの画像と同じ表示幅にする（カード内幅の約30%）
+      width: calc((100% - 60px) * 0.3);
       @media print, screen and (max-width: 1000px) {
         width: 100%;
       }
