@@ -282,7 +282,7 @@
             />
             <div class="prep-info">
               <p class="prep-catch">
-                <span>第1回</span>で<span>弱点</span>を発見！<br class="prep-br-pc" /><span>第2回</span>で<span>成果</span>を確認！
+                🟨 <span>第1回</span>で<span>弱点</span>を発見！<br class="prep-br-pc" />🟨 <span>第2回</span>で<span>成果</span>を確認！
               </p>
               <ul class="prep-spec">
                 <li><span class="prep-mark">◆</span> 試験時間：130分</li>
