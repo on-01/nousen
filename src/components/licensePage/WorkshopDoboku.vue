@@ -874,10 +874,8 @@
                   <th>配信日程</th>
                   <td>
                     一次：4月27日～11月30日
-                    <span class="-red">【受付中】</span>
                     <br />
                     二次：3月01日～11月30日
-                    <span class="-red">【受付中】</span>
                   </td>
                 </tr>
                 <tr>
