@@ -273,26 +273,26 @@
           </p>
         </div>
         <div class="prep-item">
-          <h3 class="prep-head">第一次検定 予想模擬試験</h3>
+          <h3 class="prep-head">第一次検定 予想模擬試験（2回分）</h3>
           <div class="prep-body">
             <img
               class="prep-img"
               src="../../assets/img/license_page/doboku_s/ichiji_mogi_2kyu.webp"
-              alt="2級土木施工管理技士 第一次検定 予想模擬試験"
+              alt="2級土木施工管理技士 第一次検定 予想模擬試験（2回分）"
             />
             <div class="prep-info">
               <p class="prep-catch">
-                <span>本試験</span>に向けた学習の<br class="prep-br-pc" /><span>総仕上</span>げ！
+                🟨 <span>第1回</span>で<span>弱点</span>を発見！<br class="prep-br-pc" />🟨 <span>第2回</span>で<span>成果</span>を確認！
               </p>
               <ul class="prep-spec">
                 <li><span class="prep-mark">◆</span> 試験時間：130分</li>
-                <li><span class="prep-mark">◆</span> 問題数：全61問</li>
+                <li><span class="prep-mark">◆</span> 問題数：各回66問（45問解答）</li>
                 <li><span class="prep-mark">◆</span> 解答解説付き</li>
               </ul>
             </div>
           </div>
           <p class="prep-text">
-            2級土木施工管理技士の第一次検定の出題傾向を分析した、能センオリジナルの予想模擬試験です。本試験前の実力確認や時間配分の練習、苦手分野の最終確認にご活用いただけます。
+            2級土木施工管理技士の第一次検定対策として、過去の出題傾向を分析し、能セン独自の予想模擬試験を2回分ご用意しました。本試験を想定した時間配分の練習や、実力の最終確認にご活用ください。
           </p>
         </div>
       </div>
@@ -635,12 +635,12 @@
 
   .prep-img {
     display: block;
-    width: 52%;
+    width: 60%;
     height: auto;
     flex-shrink: 0;
     @media print, screen and (max-width: 1000px) {
       width: 100%;
-      max-width: 400px;
+      max-width: 460px;
       margin: 0 auto;
     }
   }
@@ -701,8 +701,8 @@
   .prep-item.-wide {
     width: 100%;
     .prep-img {
-      // 2列カードの画像と同じ表示幅にする（カード内幅の約26%）
-      width: calc((100% - 60px) * 0.26);
+      // 2列カードの画像と同じ表示幅にする（カード内幅の約30%）
+      width: calc((100% - 60px) * 0.3);
       @media print, screen and (max-width: 1000px) {
         width: 100%;
       }

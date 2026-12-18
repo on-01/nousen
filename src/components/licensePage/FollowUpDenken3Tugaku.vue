@@ -227,7 +227,7 @@
               </p>
               <p class="follow-heading">📅 サポート期間：24か月</p>
               <p class="follow-text">
-                じっくり学べる2年間、安心してご利用いただけます。
+                ※基礎講座・模擬試験のみのお申し込みは、能センサポの対象外となります。
               </p>
               <p class="follow-heading">✨ サービスの特長（5つの安心）</p>
               <p class="follow-text">
@@ -402,7 +402,7 @@
                       📅 サポート期間：24か月
                     </p>
                     <p class="workshop-orangeLine__text">
-                      じっくり学べる2年間、安心してご利用いただけます。
+                      ※基礎講座・模擬試験のみのお申し込みは、能センサポの対象外となります。
                     </p>
                     <p class="workshop-orangeLine__heading -third">
                       ✨ サービスの特長（5つの安心）

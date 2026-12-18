@@ -895,10 +895,8 @@
                   <th>配信日程</th>
                   <td>
                     一次：5月11日～11月30日まで
-                    <span class="-red">【受付中】</span>
                     <br />
                     二次：2月27日～11月30日まで
-                    <span class="-red">【受付中】</span>
                   </td>
                 </tr>
                 <tr>
