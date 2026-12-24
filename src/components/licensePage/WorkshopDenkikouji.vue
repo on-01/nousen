@@ -518,6 +518,9 @@
       <div class="add-wrapper">
         <p class="add-title">学習内容</p>
         <div class="add-studyWrap">
+          <p class="add-lead">
+            最新の出題傾向を踏まえ、合格に必要な知識を基礎から効率よく学習します。
+          </p>
           <p class="add-text1">【一次コース】</p>
           <p class="add-text2">
             <span>✅電気工学・電気設備</span>
@@ -1412,6 +1415,11 @@
   }
   .add-wrapper {
     margin: 0 auto;
+  }
+  .add-lead {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 24px;
   }
   .add-text1 {
     font-size: 18px;
