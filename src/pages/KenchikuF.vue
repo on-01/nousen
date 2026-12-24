@@ -57,7 +57,7 @@
               altText="1級建築施工管理技士 講習会 通信講座 web講座"
             />
             <div class="bg-lightBlue -pd100">
-              <ScheduleKenchiku title="令和8年度 建築施工管理技士 試験日程" />
+              <ScheduleSekoukanri course="kenchikuF" />
               <TestOverviewKenchiku1 />
 
               <!-- <QualityKenchikuF
@@ -754,7 +754,7 @@
   import Fsc from "../components/licensePage/Fsc.vue";
   import SetCourse2 from "../components/licensePage/SetCourse2.vue";
   import QualityKenchikuF from "../components/licensePage/QualityKenchikuF.vue";
-  import ScheduleKenchiku from "../components/licensePage/ScheduleKenchiku.vue";
+  import ScheduleSekoukanri from "../components/licensePage/ScheduleSekoukanri.vue";
   import ExamKenchiku from "../components/licensePage/ExamKenchiku.vue";
   import SupportSecondKenchiku from "../components/licensePage/SupportSecondKenchiku.vue";
   import FollowUpKenchokuF from "../components/licensePage/FollowUpKenchokuF.vue";
@@ -832,7 +832,7 @@
       SetCourse2,
       QualityKenchikuF,
       WorkshopKenchikuF,
-      ScheduleKenchiku,
+      ScheduleSekoukanri,
       ExamKenchiku,
       FollowUpKenchokuF,
       TestOverviewKenchiku1,

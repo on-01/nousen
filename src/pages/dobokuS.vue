@@ -57,7 +57,7 @@
               altText="2級土木施工管理技士 講習会 通信講座 web講座"
             />
             <div class="bg-lightBlue -pd100">
-              <ScheduleDoboku title="令和8年度 土木施工管理技士 試験日程" />
+              <ScheduleSekoukanri course="dobokuS" />
               <TestOverviewDoboku />
 
               <!-- <QualityDoboku
@@ -698,7 +698,7 @@
   import SetCourse2 from "../components/licensePage/SetCourse2.vue";
   import QualityDoboku from "../components/licensePage/QualityDoboku.vue";
   import WorkshopDoboku from "../components/licensePage/WorkshopDoboku.vue";
-  import ScheduleDoboku from "../components/licensePage/ScheduleDoboku.vue";
+  import ScheduleSekoukanri from "../components/licensePage/ScheduleSekoukanri.vue";
   import ExamDoboku from "../components/licensePage/ExamDoboku.vue";
   import ExamKenchiku from "../components/licensePage/ExamKenchiku.vue";
   import SupportDoboku from "../components/licensePage/SupportDoboku.vue";
@@ -777,7 +777,7 @@
       Discount,
       SetCourse2,
       WorkshopDoboku,
-      ScheduleDoboku,
+      ScheduleSekoukanri,
       ExamDoboku,
       ExamKenchiku,
       ExamSecond,

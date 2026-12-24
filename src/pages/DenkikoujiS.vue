@@ -83,9 +83,7 @@
               altText="2級電気工事施工管理技士 講習会 通信講座 web講座"
             />
             <div class="bg-lightBlue -pd">
-              <ScheduleDenkikouji
-                title="令和8年度 電気工事施工管理技士 試験日程"
-              />
+              <ScheduleSekoukanri course="denkikoujiS" />
               <TestOverviewDenkikouji />
 
               <!-- <div class="exam-link-wrapper -column">
@@ -455,7 +453,7 @@
   import TestOverviewDenkikouji from "../components/licensePage/TestOverviewDenkikouji.vue";
   import Explanation from "../components/licensePage/Explanation.vue";
   import ExplanationDenkikouji from "../components/licensePage/ExplanationDenkikouji.vue";
-  import ScheduleDenkikouji from "../components/licensePage/ScheduleDenkikouji.vue";
+  import ScheduleSekoukanri from "../components/licensePage/ScheduleSekoukanri.vue";
   import NewPvMovieDenkikouji from "../components/licensePage/NewPvMovieDenkikouji.vue";
   import LectureDenkikouji from "../components/licensePage/LectureDenkikouji.vue";
   import FollowUpDenkikouji from "../components/licensePage/FollowUpDenkikouji.vue";
@@ -519,7 +517,7 @@
       TestOverviewDenkikouji,
       Explanation,
       ExplanationDenkikouji,
-      ScheduleDenkikouji,
+      ScheduleSekoukanri,
       NewPvMovieDenkikouji,
       LectureDenkikouji,
       FollowUpDenkikouji,
